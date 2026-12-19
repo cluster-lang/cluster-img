@@ -1,0 +1,6 @@
+bin/cluster-img
+bin/cluster-img-clil
+bin/cluster-img.exe
+tests/out/
+*.o
+*.tmp

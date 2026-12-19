@@ -1,0 +1,5 @@
+Responsive set for Jama_Masjid,_Delhi.jpg:
+  [OK] examples/jama_masjid_results/responsive/Jama_Masjid,_Delhi-320w.webp (320x227, 10610 B)
+  [OK] examples/jama_masjid_results/responsive/Jama_Masjid,_Delhi-640w.webp (640x454, 36726 B)
+  [OK] examples/jama_masjid_results/responsive/Jama_Masjid,_Delhi-960w.webp (960x681, 80122 B)
+  HTML: <img src="Jama_Masjid,_Delhi-1280w.webp" srcset="Jama_Masjid,_Delhi-320w.webp 320w, Jama_Masjid,_Delhi-640w.webp 640w, Jama_Masjid,_Delhi-960w.webp 960w" sizes="(max-width: 768px) 100vw, 50vw" loading="lazy" decoding="async" alt="">

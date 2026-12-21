@@ -1,5 +1,7 @@
 # `cluster-img`
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 A standalone, zero-dependency, pure-Cluster full media pipeline CLI (`616 KB` native Linux binary, `949 KB` Windows `.exe`) for web, CMS, and static-site asset optimization.
 
 ## Features

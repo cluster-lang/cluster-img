@@ -29,12 +29,10 @@ fn bin_ensure(&b: BinBuf, need: int):
     mut ncap := b.cap * 2
     while ncap < b.len + need:
         ncap = ncap * 2
-    nb := mem_alloc(ncap)
-    if b.len > 0:
-        memcpy(nb, b.data, b.len)
-    mem_free(b.data)
-    b.data = nb
-    b.cap = ncap
+    nb := mem_realloc(b.data, ncap)
+    if nb != null:
+        b.data = nb
+        b.cap = ncap
 
 fn bin_push(&b: BinBuf, v: int):
     bin_ensure(&b, 1)
@@ -63,11 +61,10 @@ fn bin_push_u32le(&b: BinBuf, v: int):
 
 fn bin_push_str(&b: BinBuf, s: string):
     n := str_len(s)
+    if n <= 0:
+        return
     bin_ensure(&b, n)
-    mut i := 0
-    while i < n:
-        ptr_write_u8(ptr_add(b.data, b.len + i), str_byte(s, i))
-        i += 1
+    memcpy(ptr_add(b.data, b.len), str_cstr(s), n)
     b.len += n
 
 fn bin_write_file(b: BinBuf, path: string) -> bool:

@@ -1,7 +1,7 @@
 // Pure-Cluster Lossy VP8 (RFC 6386) Keyframe Encoder.
 
-import "src/image.cl"
-import "src/vp8_common.cl"
+import src.image
+import src.vp8_common
 
 fn vp8e_pred_block(plane: ptr, stride: int, x0: int, y0: int, mode: int, sz: int, out_pred: ptr):
     if mode == 0:

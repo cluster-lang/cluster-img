@@ -1,7 +1,7 @@
 // Pure-Cluster WebP decoder (VP8L lossless + VP8 intra-keyframe lossy).
 
-import "src/image.cl"
-import "src/vp8_common.cl"
+import src.image
+import src.vp8_common
 
 model Vp8lBr:
     data: string := ""

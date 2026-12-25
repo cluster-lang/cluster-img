@@ -1,6 +1,6 @@
 // Pure-Cluster GIF87a/89a decoder (LZW + GCE transparency + interlacing).
 
-import "src/image.cl"
+import src.image
 
 model GifAnim:
     ok: int := 0

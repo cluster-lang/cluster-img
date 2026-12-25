@@ -1,6 +1,6 @@
 // Pure-Cluster Baseline DCT JPEG decoder (SOF0: 4:4:4, 4:2:2, 4:2:0, Grayscale).
 
-import "src/image.cl"
+import src.image
 
 model JpgHuff:
     mincode: vector[int] := vector[int]()

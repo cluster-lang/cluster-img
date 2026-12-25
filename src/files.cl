@@ -1,8 +1,8 @@
 // Recursive image discovery, extension filtering, sorting and file checks.
 
-import "std/strings.zk"
-import "std/sysutil.cl"
-import "src/paths.cl"
+import std.strings
+import std.sysutil
+import src.paths
 
 fn im_is_image_ext(path: string) -> int:
     ext := p_lower_ext(path)

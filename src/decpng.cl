@@ -1,8 +1,8 @@
 // Pure-Cluster PNG decoder, emits RGBA.
 
-import "std/sysutil.cl"
-import "src/image.cl"
-import "src/inflate.cl"
+import std.sysutil
+import src.image
+import src.inflate
 
 fn png_paeth(a: int, b: int, c: int) -> int:
     p := a + b - c

@@ -1,6 +1,6 @@
 // Pure-Cluster BMP decoder (24-bit and 32-bit uncompressed BI_RGB).
 
-import "src/image.cl"
+import src.image
 
 fn dec_bmp_bytes(data: string) -> RawImage:
     n := string_length(data)

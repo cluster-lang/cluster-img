@@ -1,7 +1,7 @@
 // Path and string helpers for image-to-webp.
 
-import "std/sysutil.cl"
-import "std/strings.zk"
+import std.sysutil
+import std.strings
 
 fn p_join(a: string, b: string) -> string:
     if a == "":

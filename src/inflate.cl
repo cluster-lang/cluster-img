@@ -1,7 +1,7 @@
 // Pure-Cluster DEFLATE / zlib inflate (port of the public-domain puff algorithm).
 // Used by PNG and compressed TIFF decoders.
 
-import "std/sysutil.cl"
+import std.sysutil
 
 model Huff:
     counts: vector[int] := vector[int]()

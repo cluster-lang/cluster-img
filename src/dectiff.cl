@@ -1,6 +1,6 @@
 // Pure-Cluster TIFF decoder (II/MM uncompressed 8-bit RGB, RGBA, Grayscale).
 
-import "src/image.cl"
+import src.image
 
 fn tiff_u16(data: string, o: int, le: int) -> int:
     if le == 1:

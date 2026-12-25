@@ -1,7 +1,7 @@
 // Common decoded-image container and byte helpers for pure-Cluster decoders.
 
-import "std/sysutil.cl"
-import "src/paths.cl"
+import std.sysutil
+import src.paths
 
 model RawImage:
     ok: int := 0

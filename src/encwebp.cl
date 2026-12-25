@@ -1,8 +1,8 @@
 // Pure-Cluster WebP Encoder (VP8L Lossless with SubtractGreen + LZ77 + Canonical Huffman).
 
-import "src/image.cl"
-import "src/vp8_common.cl"
-import "src/encvp8.cl"
+import src.image
+import src.vp8_common
+import src.encvp8
 
 model Vp8lBw:
     buf: ByteBuf := ByteBuf()

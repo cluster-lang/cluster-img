@@ -1,6 +1,6 @@
 // Shared RFC 6386 VP8 tables and boolean arithmetic coder helpers.
 
-import "src/image.cl"
+import src.image
 
 // Byte buffer builder for bitstreams
 model ByteBuf:
